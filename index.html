@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toldos y Velas Acosta Spa | Soluciones de Sombra a Medida</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Toldos y Velas Acosta Spa: Fabricación e instalación de toldos y velas de sombra a medida para terrazas, patios, quinchos, restaurantes y espacios comerciales. Protege tus espacios exteriores con elegancia.">
+    <meta name="keywords" content="Toldos, Velas de sombra, Protección solar, Soluciones de sombra, Toldos a medida, Velas de sombra a medida, Protección de terrazas, Sombra para espacios exteriores">
+    <meta name="robots" content="index, follow">
+
+    <!-- Fonts & Styling -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#FDFBF7',
+                            100: '#F7F2E8',
+                            200: '#EBE2D3',
+                            300: '#D9C8AF',
+                            400: '#C2AA86',
+                            500: '#A68A62',
+                            600: '#8A6E48',
+                            700: '#6E5536',
+                            800: '#4D3B24',
+                            900: '#2C2114',
+                        },
+                        neutral: {
+                            950: '#0F1012',
+                            900: '#17191C',
+                            800: '#25282E',
+                            700: '#3D424D',
+                            100: '#F3F4F6',
+                            50: '#FAFAFA'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Custom Architectural Aesthetics */
+        .glass-nav {
+            background: rgba(253, 251, 247, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(15, 16, 18, 0.65) 0%, rgba(15, 16, 18, 0.85) 100%);
+        }
+        .text-shadow-sm {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        /* Custom Smooth Transition Cards */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-brand-50 text-neutral-900 font-sans antialiased selection:bg-brand-300 selection:text-neutral-900">
+
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-brand-200/60 transition-all duration-300" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-brand-900 text-brand-100 flex items-center justify-center font-serif text-xl font-bold group-hover:bg-brand-700 transition-colors">
+                    A
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-serif text-lg font-bold tracking-tight text-neutral-900 leading-none">Acosta Spa</span>
+                    <span class="text-[10px] tracking-widest uppercase text-brand-600 font-semibold mt-1">Toldos & Velas</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-neutral-700">
+                <a href="#soluciones" class="hover:text-brand-700 transition-colors">Soluciones</a>
+                <a href="#beneficios" class="hover:text-brand-700 transition-colors">Beneficios</a>
+                <a href="#galeria" class="hover:text-brand-700 transition-colors">Proyectos</a>
+                <a href="#proceso" class="hover:text-brand-700 transition-colors">Proceso</a>
+                <a href="#faq" class="hover:text-brand-700 transition-colors">Preguntas</a>
+            </nav>
+
+            <!-- Action Button Header -->
+            <div class="hidden sm:flex items-center gap-3">
+                <button onclick="openWhatsappModal()" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-emerald-600 hover:bg-emerald-700 transition-all duration-200 shadow-md hover:shadow-lg gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Cotiza por WhatsApp</span>
+                </button>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-neutral-700 hover:bg-brand-100 focus:outline-none" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars text-xl" id="menuIcon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="hidden md:hidden bg-brand-50 border-b border-brand-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#soluciones" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-neutral-800 hover:text-brand-700">Soluciones</a>
+            <a href="#beneficios" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-neutral-800 hover:text-brand-700">Beneficios</a>
+            <a href="#galeria" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-neutral-800 hover:text-brand-700">Proyectos</a>
+            <a href="#proceso" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-neutral-800 hover:text-brand-700">Proceso</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-neutral-800 hover:text-brand-700">Preguntas</a>
+            <div class="pt-2">
+                <button onclick="openWhatsappModal()" class="w-full flex items-center justify-center px-5 py-3 rounded-full text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 gap-2 shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Cotiza por WhatsApp</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO -->
+    <section class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-neutral-900">
+        <!-- Background Image Container with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- Simulated High Quality Architectural Outdoor Shadow Installation Background -->
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1920" 
+                 alt="Toldo y vela de sombra instalada en terraza exterior" 
+                 class="w-full h-full object-cover object-center opacity-40 scale-105 transform transition-transform duration-10000"
+                 onerror="this.src='https://placehold.co/1900x1080/2C2114/FFFFFF?text=[FOTOGRAFÍA+DE+TERRAZA+Y+SOMBRA]'">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl space-y-8">
+                
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-900/80 border border-brand-400/30 backdrop-blur-md">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brand-200">Fabricación e Instalación Personalizada</span>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-white tracking-tight leading-[1.15] text-shadow-sm">
+                    Creamos espacios más cómodos y protegidos del sol.
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="text-lg sm:text-xl text-neutral-300 font-light leading-relaxed max-w-2xl">
+                    Soluciones de sombra hechas a la medida de cada proyecto. Diseñamos e instalamos toldos y velas ajustados a la arquitectura y dimensiones de tu espacio.
+                </p>
+
+                <!-- CTAs -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                    <button onclick="openWhatsappModal()" class="inline-flex items-center justify-center px-8 py-4 rounded-full text-base font-bold text-white bg-emerald-600 hover:bg-emerald-500 transition-all duration-300 shadow-xl hover:shadow-emerald-900/30 gap-3 group">
+                        <i class="fa-brands fa-whatsapp text-2xl group-hover:scale-110 transition-transform"></i>
+                        <span>Cotiza por WhatsApp</span>
+                    </button>
+                    
+                    <a href="#soluciones" class="inline-flex items-center justify-center px-7 py-4 rounded-full text-base font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-sm transition-all duration-300 gap-2">
+                        <span>Ver Soluciones</span>
+                        <i class="fa-solid fa-arrow-down text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Subtle Micro-trust indicators -->
+                <div class="pt-8 grid grid-cols-2 sm:grid-cols-3 gap-6 border-t border-white/10 text-neutral-300 text-xs sm:text-sm">
+                    <div class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-compass-drafting text-brand-300 text-lg"></i>
+                        <span>Diseño a medida</span>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-screwdriver-wrench text-brand-300 text-lg"></i>
+                        <span>Instalación directa</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 col-span-2 sm:col-span-1">
+                        <i class="fa-solid fa-sun text-brand-300 text-lg"></i>
+                        <span>Protección eficiente</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: PROPUESTA DE VALOR -->
+    <section class="py-20 bg-brand-50 relative border-b border-brand-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl p-8 sm:p-12 lg:p-16 shadow-xl border border-brand-200/80 relative overflow-hidden">
+                
+                <div class="absolute top-0 right-0 w-96 h-96 bg-brand-100 rounded-full filter blur-3xl opacity-50 -mr-20 -mt-20 pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Nuestra propuesta de valor</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900 leading-tight">
+                            No hacemos soluciones genéricas.
+                        </h2>
+                        <p class="text-neutral-700 text-lg leading-relaxed">
+                            Cada terraza, patio o fachada tiene características únicas de sol, viento y estructura. En <strong>Toldos y Velas Acosta Spa</strong> creemos que una protección solar efectiva no solo debe cumplir una función técnica, sino también integrarse armónicamente con la estética de tu propiedad.
+                        </p>
+                        <p class="text-neutral-600 leading-relaxed">
+                            Buscamos comprender primero las necesidades específicas de tu espacio para fabricar e instalar una solución que combine resistencia, confort térmico y elegancia.
+                        </p>
+                    </div>
+
+                    <!-- Visual Accent Grid -->
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                        <div class="bg-brand-50 p-6 rounded-2xl border border-brand-200/80 space-y-2">
+                            <i class="fa-solid fa-ruler-combined text-2xl text-brand-700"></i>
+                            <h3 class="font-bold text-neutral-900 text-base">Ajuste Exacto</h3>
+                            <p class="text-xs text-neutral-600">Dimensiones calculadas para cubrir exactamente el área requerida.</p>
+                        </div>
+                        <div class="bg-brand-50 p-6 rounded-2xl border border-brand-200/80 space-y-2">
+                            <i class="fa-solid fa-palette text-2xl text-brand-700"></i>
+                            <h3 class="font-bold text-neutral-900 text-base">Estética Cuidada</h3>
+                            <p class="text-xs text-neutral-600">Líneas limpias que complementan el diseño arquitectónico.</p>
+                        </div>
+                        <div class="bg-brand-50 p-6 rounded-2xl border border-brand-200/80 space-y-2">
+                            <i class="fa-solid fa-shield-sun text-2xl text-brand-700"></i>
+                            <h3 class="font-bold text-neutral-900 text-base">Protección Solar</h3>
+                            <p class="text-xs text-neutral-600">Reducción efectiva del impacto térmico e incidencia directa del sol.</p>
+                        </div>
+                        <div class="bg-brand-50 p-6 rounded-2xl border border-brand-200/80 space-y-2">
+                            <i class="fa-solid fa-user-check text-2xl text-brand-700"></i>
+                            <h3 class="font-bold text-neutral-900 text-base">Atención Directa</h3>
+                            <p class="text-xs text-neutral-600">Acompañamiento en el análisis y propuesta de la solución.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: SOLUCIONES -->
+    <section id="soluciones" class="py-24 bg-brand-100/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Lo que hacemos</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">Soluciones de Sombra Adaptadas</h2>
+                <p class="text-neutral-600 text-base sm:text-lg">
+                    Diseñamos, fabricamos e instalamos elementos de protección solar pensados para resolver la falta de sombra con durabilidad y atractivo visual.
+                </p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Solution 1: Toldos -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-brand-200 shadow-md card-hover flex flex-col">
+                    <div class="h-60 overflow-hidden relative bg-neutral-200">
+                        <img src="https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?auto=format&fit=crop&q=80&w=800" 
+                             alt="Toldo retractable para terraza" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                             onerror="this.src='https://placehold.co/800x600/EBE2D3/2C2114?text=[FOTOGRAFÍA+DE+TOLDO]'">
+                        <div class="absolute top-4 left-4 bg-brand-900/90 text-white text-xs font-semibold px-3 py-1 rounded-full backdrop-blur-md">
+                            Protección Clásica
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-neutral-900 mb-2">Toldos</h3>
+                            <p class="text-neutral-600 text-sm leading-relaxed">
+                                Soluciones versátiles de cobertura solar diseñadas para proteger ventanas, terrazas y accesos contra la radiación directa y el exceso de luz.
+                            </p>
+                        </div>
+                        <ul class="text-xs text-neutral-600 space-y-2 pt-2 border-t border-neutral-100">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Cobertura adaptable a balcones y terrazas</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Optimización de temperatura interior y exterior</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Solution 2: Velas de Sombra -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-brand-200 shadow-md card-hover flex flex-col">
+                    <div class="h-60 overflow-hidden relative bg-neutral-200">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800" 
+                             alt="Velas de sombra instaladas en patios" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                             onerror="this.src='https://placehold.co/800x600/EBE2D3/2C2114?text=[FOTOGRAFÍA+DE+VELA+DE+SOMBRA]'">
+                        <div class="absolute top-4 left-4 bg-brand-900/90 text-white text-xs font-semibold px-3 py-1 rounded-full backdrop-blur-md">
+                            Diseño Moderno
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-neutral-900 mb-2">Velas de Sombra</h3>
+                            <p class="text-neutral-600 text-sm leading-relaxed">
+                                Alternativas arquitectónicas y ligeras que aportan dinamismo y cobertura sombra en áreas amplias como patios, jardines y sectores de descanso.
+                            </p>
+                        </div>
+                        <ul class="text-xs text-neutral-600 space-y-2 pt-2 border-t border-neutral-100">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Estructura visualmente ligera y contemporánea</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Geometrías ajustadas al perímetro disponible</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Solution 3: Soluciones a Medida -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-brand-200 shadow-md card-hover flex flex-col">
+                    <div class="h-60 overflow-hidden relative bg-neutral-200">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800" 
+                             alt="Proyecto de sombra integral para terrazas o restaurantes" 
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                             onerror="this.src='https://placehold.co/800x600/EBE2D3/2C2114?text=[FOTOGRAFÍA+SOLUCIÓN+A+MEDIDA]'">
+                        <div class="absolute top-4 left-4 bg-brand-900/90 text-white text-xs font-semibold px-3 py-1 rounded-full backdrop-blur-md">
+                            Proyectos Integrales
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-neutral-900 mb-2">Soluciones a Medida</h3>
+                            <p class="text-neutral-600 text-sm leading-relaxed">
+                                Propuestas combinadas o configuraciones especiales para recintos comerciales, terrazas gastronómicas o esquemas residenciales complejos.
+                            </p>
+                        </div>
+                        <ul class="text-xs text-neutral-600 space-y-2 pt-2 border-t border-neutral-100">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Evaluación de puntos de anclaje y soportes</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Fabricación considerando uso intensivo</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA Prompt Banner -->
+            <div class="bg-brand-900 rounded-2xl p-6 sm:p-8 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
+                <div class="space-y-1 text-center sm:text-left">
+                    <h4 class="text-xl font-serif font-semibold">¿Tienes dudas sobre cuál es la mejor opción para tu espacio?</h4>
+                    <p class="text-brand-200 text-sm">Conversemos directamente por WhatsApp y analicemos tu idea.</p>
+                </div>
+                <button onclick="openWhatsappModal()" class="shrink-0 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-neutral-900 bg-brand-200 hover:bg-white transition-colors gap-2 inline-flex items-center">
+                    <i class="fa-brands fa-whatsapp text-lg text-emerald-700"></i>
+                    <span>Consultar por WhatsApp</span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 4: BENEFICIOS -->
+    <section id="beneficios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <div class="text-center max-w-2xl mx-auto space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Ventajas Principales</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">Por qué incorporar sombra a tu espacio</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <!-- Benefit 1 -->
+                <div class="p-8 rounded-2xl bg-brand-50 border border-brand-200/70 space-y-5 text-center sm:text-left">
+                    <div class="w-14 h-14 rounded-xl bg-brand-900 text-brand-200 flex items-center justify-center text-2xl mx-auto sm:mx-0 shadow-md">
+                        <i class="fa-solid fa-sun-plant-wilt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-neutral-900">Protección Solar</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed">
+                        Disminuye la exposición directa a los rayos solares y el calor acumulado en pisos o ventanales, ayudando a generar espacios notablemente más frescos y agradables.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="p-8 rounded-2xl bg-brand-50 border border-brand-200/70 space-y-5 text-center sm:text-left">
+                    <div class="w-14 h-14 rounded-xl bg-brand-900 text-brand-200 flex items-center justify-center text-2xl mx-auto sm:mx-0 shadow-md">
+                        <i class="fa-solid fa-house-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-neutral-900">Aprovechamiento del Espacio</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed">
+                        Permite disfrutar terrazas, patios, quinchos y áreas exteriores durante las horas de mayor radiación solar, convirtiendo lugares en desuso en zonas habitables.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="p-8 rounded-2xl bg-brand-50 border border-brand-200/70 space-y-5 text-center sm:text-left">
+                    <div class="w-14 h-14 rounded-xl bg-brand-900 text-brand-200 flex items-center justify-center text-2xl mx-auto sm:mx-0 shadow-md">
+                        <i class="fa-solid fa-pen-ruler"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-neutral-900">Soluciones a Medida</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed">
+                        Cada proyecto se proyecta y fabrica considerando las cotas, orientación y requerimientos estéticos de cada entorno particular.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: PARA QUIÉN ES -->
+    <section class="py-24 bg-brand-50 border-y border-brand-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div class="max-w-2xl space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Público y Aplicaciones</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">Diseñado para proyectos residenciales y comerciales</h2>
+                </div>
+                <p class="text-neutral-600 text-sm max-w-md">
+                    Entregamos soluciones orientadas a proteger del sol diversos tipos de entornos con un acabado limpio y profesional.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Target 1: Hogares y Familias -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 shadow-sm hover:shadow-md transition-shadow space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-brand-100 text-brand-800 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="font-bold text-neutral-900 text-lg">Hogares y Familias</h3>
+                    <p class="text-neutral-600 text-xs leading-relaxed">
+                        Protección solar para terrazas familiares, balcones, patios traseros y jardines residenciales.
+                    </p>
+                </div>
+
+                <!-- Target 2: Quinchos y Terrazas -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 shadow-sm hover:shadow-md transition-shadow space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-brand-100 text-brand-800 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3 class="font-bold text-neutral-900 text-lg">Terrazas y Quinchos</h3>
+                    <p class="text-neutral-600 text-xs leading-relaxed">
+                        Espacios de reunión al aire libre que requieren sombra continua durante comidas y encuentros.
+                    </p>
+                </div>
+
+                <!-- Target 3: Restaurantes y Cafés -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 shadow-sm hover:shadow-md transition-shadow space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-brand-100 text-brand-800 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <h3 class="font-bold text-neutral-900 text-lg">Restaurantes y Comercios</h3>
+                    <p class="text-neutral-600 text-xs leading-relaxed">
+                        Aumenta la capacidad útil de atención en mesas exteriores brindando confort térmico a clientes.
+                    </p>
+                </div>
+
+                <!-- Target 4: Empresas y Oficinas -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 shadow-sm hover:shadow-md transition-shadow space-y-4">
+                    <div class="w-10 h-10 rounded-lg bg-brand-100 text-brand-800 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="font-bold text-neutral-900 text-lg">Empresas e Instalaciones</h3>
+                    <p class="text-neutral-600 text-xs leading-relaxed">
+                        Zonas de descanso para colaboradores, patios corporativos y accesos expuestos al sol directo.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 6: GALERÍA DE TRABAJOS -->
+    <section id="galeria" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div class="space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Galería de Proyectos</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">Ejemplos de Trabajos Realizados</h2>
+                    <p class="text-neutral-600 text-sm max-w-xl">
+                        Explora algunas de las soluciones de sombra integradas en diversos tipos de recintos.
+                    </p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="flex flex-wrap gap-2 text-xs font-semibold" id="galleryFilters">
+                    <button onclick="filterGallery('all')" class="px-4 py-2 rounded-full bg-brand-900 text-white transition-all filter-btn active" data-filter="all">Todos</button>
+                    <button onclick="filterGallery('toldos')" class="px-4 py-2 rounded-full bg-brand-100 text-neutral-700 hover:bg-brand-200 transition-all filter-btn" data-filter="toldos">Toldos</button>
+                    <button onclick="filterGallery('velas')" class="px-4 py-2 rounded-full bg-brand-100 text-neutral-700 hover:bg-brand-200 transition-all filter-btn" data-filter="velas">Velas de Sombra</button>
+                    <button onclick="filterGallery('comerciales')" class="px-4 py-2 rounded-full bg-brand-100 text-neutral-700 hover:bg-brand-200 transition-all filter-btn" data-filter="comerciales">Comerciales</button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+                
+                <!-- Project Item 1 -->
+                <div class="gallery-item toldos group relative rounded-2xl overflow-hidden bg-neutral-100 aspect-[4/3] border border-brand-200/80 shadow-sm cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200', 'Proyecto Toldo en Terraza Residencial')">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800" 
+                         alt="Instalación de Toldo Residencial" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/2C2114/FFFFFF?text=[FOTOGRAFÍA+DEL+PROYECTO]'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/20 to-transparent opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">
+                        <span class="text-xs uppercase font-bold tracking-widest text-brand-300">Toldo Residencial</span>
+                        <h3 class="font-serif font-bold text-lg">Protección solar para área de terraza</h3>
+                        <p class="text-xs text-neutral-300 mt-1">[FOTOGRAFÍA DEL PROYECTO]</p>
+                    </div>
+                </div>
+
+                <!-- Project Item 2 -->
+                <div class="gallery-item velas group relative rounded-2xl overflow-hidden bg-neutral-100 aspect-[4/3] border border-brand-200/80 shadow-sm cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1200', 'Vela de Sombra en Patio Trasero')">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800" 
+                         alt="Vela de sombra instalada en quincho o patio" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/2C2114/FFFFFF?text=[FOTOGRAFÍA+DEL+PROYECTO]'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/20 to-transparent opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">
+                        <span class="text-xs uppercase font-bold tracking-widest text-brand-300">Vela de Sombra</span>
+                        <h3 class="font-serif font-bold text-lg">Cobertura liviana para quincho exterior</h3>
+                        <p class="text-xs text-neutral-300 mt-1">[FOTOGRAFÍA DEL PROYECTO]</p>
+                    </div>
+                </div>
+
+                <!-- Project Item 3 -->
+                <div class="gallery-item comerciales group relative rounded-2xl overflow-hidden bg-neutral-100 aspect-[4/3] border border-brand-200/80 shadow-sm cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=1200', 'Toldo para Terraza Comercial')">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800" 
+                         alt="Toldo instalado en área de restaurant" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/2C2114/FFFFFF?text=[FOTOGRAFÍA+DEL+PROYECTO]'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/20 to-transparent opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">
+                        <span class="text-xs uppercase font-bold tracking-widest text-brand-300">Espacio Comercial</span>
+                        <h3 class="font-serif font-bold text-lg">Solución de sombra para atención exterior</h3>
+                        <p class="text-xs text-neutral-300 mt-1">[FOTOGRAFÍA DEL PROYECTO]</p>
+                    </div>
+                </div>
+
+                <!-- Project Item 4 -->
+                <div class="gallery-item velas group relative rounded-2xl overflow-hidden bg-neutral-100 aspect-[4/3] border border-brand-200/80 shadow-sm cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&q=80&w=1200', 'Vela tensada a medida')">
+                    <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&q=80&w=800" 
+                         alt="Vela tensada en jardín" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/2C2114/FFFFFF?text=[FOTOGRAFÍA+DEL+PROYECTO]'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/20 to-transparent opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">
+                        <span class="text-xs uppercase font-bold tracking-widest text-brand-300">Vela de Sombra</span>
+                        <h3 class="font-serif font-bold text-lg">Diseño a medida en patio residencial</h3>
+                        <p class="text-xs text-neutral-300 mt-1">[FOTOGRAFÍA DEL PROYECTO]</p>
+                    </div>
+                </div>
+
+                <!-- Project Item 5 -->
+                <div class="gallery-item toldos group relative rounded-2xl overflow-hidden bg-neutral-100 aspect-[4/3] border border-brand-200/80 shadow-sm cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?auto=format&fit=crop&q=80&w=1200', 'Toldo retractable para ventanales')">
+                    <img src="https://images.unsplash.com/photo-1534349762230-e0cadf78f5da?auto=format&fit=crop&q=80&w=800" 
+                         alt="Toldo en balcón exterior" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/2C2114/FFFFFF?text=[FOTOGRAFÍA+DEL+PROYECTO]'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/20 to-transparent opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">
+                        <span class="text-xs uppercase font-bold tracking-widest text-brand-300">Toldo Protegido</span>
+                        <h3 class="font-serif font-bold text-lg">Protección solar para ventanal de terraza</h3>
+                        <p class="text-xs text-neutral-300 mt-1">[FOTOGRAFÍA DEL PROYECTO]</p>
+                    </div>
+                </div>
+
+                <!-- Project Item 6 -->
+                <div class="gallery-item comerciales group relative rounded-2xl overflow-hidden bg-neutral-100 aspect-[4/3] border border-brand-200/80 shadow-sm cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200', 'Sombra para Terraza de Café')">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800" 
+                         alt="Instalación de sombra en terraza comercial" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                         onerror="this.src='https://placehold.co/800x600/2C2114/FFFFFF?text=[FOTOGRAFÍA+DEL+PROYECTO]'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-neutral-950/20 to-transparent opacity-90 sm:opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">
+                        <span class="text-xs uppercase font-bold tracking-widest text-brand-300">Proyecto Comercial</span>
+                        <h3 class="font-serif font-bold text-lg">Aprovechamiento de patio exterior</h3>
+                        <p class="text-xs text-neutral-300 mt-1">[FOTOGRAFÍA DEL PROYECTO]</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 7: TRANSFORMACIÓN Y RESULTADOS -->
+    <section class="py-24 bg-brand-900 text-white relative overflow-hidden">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl space-y-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-300">Transformación del espacio</span>
+                <h2 class="text-3xl sm:text-5xl font-serif font-bold leading-tight">
+                    Convierte espacios que casi no utilizas en lugares donde quieras estar.
+                </h2>
+                <p class="text-brand-100 text-lg leading-relaxed font-light">
+                    Es muy habitual contar con terrazas, patios o quinchos que permanecen vacíos durante las horas de mayor intensidad solar. Al instalar una solución de sombra adecuadamente proyectada, estos recintos pasan a convertirse en puntos clave de encuentro para descansar, compartir en familia o recibir clientes de forma cómoda.
+                </p>
+                
+                <div class="pt-4 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+                    <button onclick="openWhatsappModal()" class="px-8 py-4 rounded-full text-xs font-bold uppercase tracking-wider text-neutral-900 bg-brand-200 hover:bg-white transition-colors gap-3 inline-flex items-center shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-lg text-emerald-700"></i>
+                        <span>Consulta por tu Proyecto por WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 8: PROCESO DE TRABAJO -->
+    <section id="proceso" class="py-24 bg-brand-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            
+            <div class="text-center max-w-2xl mx-auto space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Paso a paso</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">Proceso Simple y Directo</h2>
+                <p class="text-neutral-600 text-sm">
+                    Cómo trabajamos para llevar a cabo la instalación de tu toldo o vela de sombra.
+                </p>
+            </div>
+
+            <!-- Steps Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6 relative">
+                
+                <!-- Step 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 space-y-3 relative shadow-sm">
+                    <span class="text-3xl font-serif font-bold text-brand-400">01</span>
+                    <h3 class="font-bold text-neutral-900 text-base">Cuéntanos sobre tu espacio</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Nos explicas qué área necesitas proteger, el uso que le das y las características generales del lugar.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 space-y-3 relative shadow-sm">
+                    <span class="text-3xl font-serif font-bold text-brand-400">02</span>
+                    <h3 class="font-bold text-neutral-900 text-base">Analizamos tu necesidad</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Evaluamos las opciones de cobertura (toldo o vela) que mejor se ajusten a la orientación y estructura.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 space-y-3 relative shadow-sm">
+                    <span class="text-3xl font-serif font-bold text-brand-400">03</span>
+                    <h3 class="font-bold text-neutral-900 text-base">Fabricamos tu solución</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Preparamos el proyecto considerando las cotas y terminaciones especificadas para el lugar.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 space-y-3 relative shadow-sm">
+                    <span class="text-3xl font-serif font-bold text-brand-400">04</span>
+                    <h3 class="font-bold text-neutral-900 text-base">Instalamos</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Realizamos el montaje y la fijación del sistema de sombra en el espacio correspondiente.
+                    </p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="bg-white p-6 rounded-2xl border border-brand-200/80 space-y-3 relative shadow-sm">
+                    <span class="text-3xl font-serif font-bold text-brand-600">05</span>
+                    <h3 class="font-bold text-neutral-900 text-base">Disfruta tu espacio</h3>
+                    <p class="text-xs text-neutral-600 leading-relaxed">
+                        Obtienes un área más fresca, confortable y protegida para usar cuando lo necesites.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 9: POR QUÉ ELEGIRNOS -->
+    <section class="py-24 bg-white border-t border-brand-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Diferenciación</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900 leading-tight">
+                        Por qué elegir Toldos y Velas Acosta Spa
+                    </h2>
+                    
+                    <blockquote class="p-6 bg-brand-50 rounded-2xl border-l-4 border-brand-700 italic text-neutral-800 text-lg font-serif">
+                        “No se trata solamente de instalar un toldo o una vela. Se trata de encontrar una solución que tenga sentido para tu espacio.”
+                    </blockquote>
+
+                    <p class="text-neutral-600 text-sm leading-relaxed">
+                        Nos enfocamos en entregar un trabajo bien terminado desde la primera comunicación hasta la instalación final. Ponemos especial énfasis en:
+                    </p>
+
+                    <div class="space-y-3 pt-2">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs shrink-0 mt-0.5"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h4 class="font-bold text-neutral-900 text-sm">Atención Personalizada</h4>
+                                <p class="text-xs text-neutral-600">Escuchamos qué requiere tu proyecto antes de proponer un formato.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs shrink-0 mt-0.5"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h4 class="font-bold text-neutral-900 text-sm">Fabricación e Instalación Directa</h4>
+                                <p class="text-xs text-neutral-600">Supervisamos el proceso completo de confección y montaje.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs shrink-0 mt-0.5"><i class="fa-solid fa-check"></i></div>
+                            <div>
+                                <h4 class="font-bold text-neutral-900 text-sm">Buenas Terminaciones</h4>
+                                <p class="text-xs text-neutral-600">Cuidamos los detalles de fijación y ajuste final para un resultado estético.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-brand-200 aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1000" 
+                             alt="Terminaciones de instalación de velaría" 
+                             class="w-full h-full object-cover"
+                             onerror="this.src='https://placehold.co/1000x750/EBE2D3/2C2114?text=[FOTOGRAFÍA+DE+TERMINACIONES]'">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10: PREGUNTAS FRECUENTES -->
+    <section id="faq" class="py-24 bg-brand-100/30 border-t border-brand-200/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="text-center space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Resolvemos tus dudas</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-neutral-900">Preguntas Frecuentes</h2>
+                <p class="text-neutral-600 text-sm">
+                    Información útil antes de solicitar tu orientación o cotización.
+                </p>
+            </div>
+
+            <!-- Accordions Container -->
+            <div class="space-y-4" id="faqAccordion">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl border border-brand-200/80 overflow-hidden transition-all shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 font-serif font-bold text-neutral-900 text-lg focus:outline-none">
+                        <span>¿Trabajan soluciones a medida?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-neutral-600 text-sm leading-relaxed border-t border-neutral-100 pt-4">
+                        Sí. Las soluciones se desarrollan considerando las características, cotas y necesidades particulares de cada espacio.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl border border-brand-200/80 overflow-hidden transition-all shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 font-serif font-bold text-neutral-900 text-lg focus:outline-none">
+                        <span>¿Cuánto cuesta instalar un toldo o una vela de sombra?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-neutral-600 text-sm leading-relaxed border-t border-neutral-100 pt-4">
+                        El valor depende de cada proyecto, incluyendo factores como las medidas requeridas, el tipo de tela o material, el tipo de instalación y las características particulares del espacio. Para conocer el valor de una solución específica, se debe solicitar una cotización directa por WhatsApp.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl border border-brand-200/80 overflow-hidden transition-all shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 font-serif font-bold text-neutral-900 text-lg focus:outline-none">
+                        <span>¿Trabajan con espacios residenciales y comerciales?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-neutral-600 text-sm leading-relaxed border-t border-neutral-100 pt-4">
+                        Sí. Realizamos proyectos tanto para hogares, familias y terrazas privadas como para restaurantes, comedores exteriores, locales comerciales y empresas.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl border border-brand-200/80 overflow-hidden transition-all shadow-sm">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center gap-4 font-serif font-bold text-neutral-900 text-lg focus:outline-none">
+                        <span>¿Cómo puedo solicitar una cotización?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-600 text-sm transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-neutral-600 text-sm leading-relaxed border-t border-neutral-100 pt-4">
+                        Solo debes hacer clic en el botón de WhatsApp en esta página, contarnos qué espacio necesitas cubrir y te orientaremos en los pasos a seguir.
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 11: CTA FINAL -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-br from-brand-900 via-neutral-900 to-brand-950 rounded-3xl p-10 sm:p-16 text-center space-y-8 relative overflow-hidden shadow-2xl">
+                
+                <div class="max-w-2xl mx-auto space-y-4 relative z-10">
+                    <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white leading-tight">
+                        ¿Quieres aprovechar mejor tu espacio exterior?
+                    </h2>
+                    <p class="text-brand-200 text-base sm:text-lg font-light">
+                        Cuéntanos qué espacio necesitas cubrir y conversemos sobre una solución de sombra adecuada para tu proyecto.
+                    </p>
+                </div>
+
+                <div class="relative z-10 pt-2 flex justify-center">
+                    <button onclick="openWhatsappModal()" class="px-9 py-5 rounded-full text-sm font-bold uppercase tracking-wider text-neutral-900 bg-brand-200 hover:bg-white transition-all transform hover:-translate-y-1 shadow-xl gap-3 inline-flex items-center">
+                        <i class="fa-brands fa-whatsapp text-2xl text-emerald-700"></i>
+                        <span>Hablar por WhatsApp</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12: FOOTER -->
+    <footer class="bg-neutral-950 text-neutral-400 py-16 border-t border-neutral-800 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                
+                <!-- Company Info -->
+                <div class="md:col-span-6 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-brand-200 text-neutral-950 flex items-center justify-center font-serif text-base font-bold">
+                            A
+                        </div>
+                        <span class="font-serif text-lg font-bold text-white">Toldos y Velas Acosta Spa</span>
+                    </div>
+                    <p class="text-xs text-neutral-400 leading-relaxed max-w-md">
+                        Fabricación e instalación de soluciones de protección solar a medida para espacios residenciales y comerciales.
+                    </p>
+                </div>
+
+                <!-- Navigation Quick Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Navegación</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#soluciones" class="hover:text-white transition-colors">Soluciones</a></li>
+                        <li><a href="#beneficios" class="hover:text-white transition-colors">Beneficios</a></li>
+                        <li><a href="#galeria" class="hover:text-white transition-colors">Galería de Trabajos</a></li>
+                        <li><a href="#proceso" class="hover:text-white transition-colors">Proceso de Trabajo</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact CTA Placeholder -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Contacto Directo</h4>
+                    <button onclick="openWhatsappModal()" class="inline-flex items-center gap-2 text-xs text-emerald-400 hover:text-emerald-300 font-medium">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>[AGREGAR LINK DE WHATSAPP]</span>
+                    </button>
+                    <p class="text-[11px] text-neutral-500">
+                        Atención y orientación comercial vía WhatsApp.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-neutral-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+                <p>© Toldos y Velas Acosta Spa. Todos los derechos reservados.</p>
+                <p>Soluciones de Sombra a Medida</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Action Button (Sticky) -->
+    <div class="fixed bottom-6 right-6 z-40">
+        <button onclick="openWhatsappModal()" aria-label="Cotizar por WhatsApp" class="w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-2xl transform hover:scale-110 transition-all duration-300 relative group">
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+            <span class="absolute right-16 top-1/2 -translate-y-1/2 bg-neutral-900 text-white text-xs font-semibold px-3 py-1.5 rounded-lg whitespace-nowrap shadow-md opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none hidden sm:block">
+                Cotizar por WhatsApp
+            </span>
+        </button>
+    </div>
+
+    <!-- WhatsApp Interactive Prompt Modal -->
+    <div id="whatsappModal" class="fixed inset-0 z-50 bg-neutral-950/70 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 space-y-6 shadow-2xl border border-brand-200 transform scale-95 transition-transform duration-300" id="whatsappModalCard">
+            
+            <div class="flex items-center justify-between border-b border-brand-100 pb-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif font-bold text-neutral-900 text-lg">Cotización por WhatsApp</h3>
+                        <p class="text-xs text-neutral-500">Toldos y Velas Acosta Spa</p>
+                    </div>
+                </div>
+                <button onclick="closeWhatsappModal()" class="text-neutral-400 hover:text-neutral-700 p-2 text-xl focus:outline-none">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Form fields to auto-prepare message -->
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase text-neutral-700 mb-1">Tipo de Solución requerida:</label>
+                    <select id="modalSolucion" class="w-full text-sm p-3 rounded-xl border border-neutral-300 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none bg-neutral-50">
+                        <option value="Toldo">Toldo</option>
+                        <option value="Vela de sombra">Vela de Sombra</option>
+                        <option value="Solución a medida / Proyecto integral">Solución a medida / Proyecto integral</option>
+                        <option value="Aún no estoy seguro, busco orientación">Aún no estoy seguro, busco orientación</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase text-neutral-700 mb-1">Tipo de espacio:</label>
+                    <select id="modalTipoEspacio" class="w-full text-sm p-3 rounded-xl border border-neutral-300 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none bg-neutral-50">
+                        <option value="Terraza residencial / Quincho">Terraza residencial / Quincho</option>
+                        <option value="Patio / Jardín">Patio / Jardín</option>
+                        <option value="Restaurante / Local comercial">Restaurante / Local comercial</option>
+                        <option value="Empresa / Oficina">Empresa / Oficina</option>
+                        <option value="Otro tipo de espacio">Otro tipo de espacio</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase text-neutral-700 mb-1">Detalle o consulta sobre tu espacio (Opcional):</label>
+                    <textarea id="modalMensaje" rows="3" placeholder="Ej: Busco cubrir una terraza expuesta al sol durante la tarde..." class="w-full text-sm p-3 rounded-xl border border-neutral-300 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none bg-neutral-50"></textarea>
+                </div>
+
+                <div class="p-3 bg-brand-50 border border-brand-200 rounded-xl text-xs text-neutral-600 space-y-1">
+                    <p class="font-semibold text-neutral-800">Enlace de destino:</p>
+                    <p class="font-mono text-[11px] text-brand-800 break-all bg-white p-1.5 rounded border border-brand-200">[AGREGAR NÚMERO O LINK DE WHATSAPP]</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <button onclick="sendWhatsappRedirect()" class="w-full py-3.5 px-6 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-emerald-600 hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Iniciar Chat por WhatsApp</span>
+                </button>
+            </div>
+
+            <p class="text-[10px] text-center text-neutral-400">
+                Los datos ingresados se utilizarán para redactar el mensaje inicial de consulta.
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 bg-neutral-950/90 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300" onclick="closeLightbox()">
+        <div class="relative max-w-4xl w-full" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-white hover:text-brand-300 text-2xl font-bold p-2 focus:outline-none">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img id="lightboxImg" src="" alt="Vista previa del proyecto" class="w-full max-h-[80vh] object-contain rounded-2xl shadow-2xl">
+            <p id="lightboxCaption" class="text-center text-white text-sm font-serif mt-4 font-semibold"></p>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            menu.classList.toggle('hidden');
+            if(menu.classList.contains('hidden')) {
+                icon.className = 'fa-solid fa-bars text-xl';
+            } else {
+                icon.className = 'fa-solid fa-xmark text-xl';
+            }
+        }
+
+        // FAQ Accordion Toggle
+        function toggleFaq(buttonElement) {
+            const answer = buttonElement.nextElementSibling;
+            const icon = buttonElement.querySelector('i');
+            const isOpen = !answer.classList.contains('hidden');
+
+            // Close all answers
+            document.querySelectorAll('.faq-answer').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('#faqAccordion i').forEach(i => i.style.transform = 'rotate(0deg)');
+
+            if(!isOpen) {
+                answer.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Gallery Filter Logic
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                if(btn.dataset.filter === category) {
+                    btn.classList.remove('bg-brand-100', 'text-neutral-700');
+                    btn.classList.add('bg-brand-900', 'text-white');
+                } else {
+                    btn.classList.remove('bg-brand-900', 'text-white');
+                    btn.classList.add('bg-brand-100', 'text-neutral-700');
+                }
+            });
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Lightbox Functions
+        function openLightbox(src, caption) {
+            const modal = document.getElementById('lightboxModal');
+            const img = document.getElementById('lightboxImg');
+            const cap = document.getElementById('lightboxCaption');
+            
+            img.src = src;
+            cap.innerText = caption;
+            
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightboxModal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        // WhatsApp Modal Control
+        function openWhatsappModal() {
+            const modal = document.getElementById('whatsappModal');
+            const card = document.getElementById('whatsappModalCard');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            card.classList.remove('scale-95');
+            card.classList.add('scale-100');
+        }
+
+        function closeWhatsappModal() {
+            const modal = document.getElementById('whatsappModal');
+            const card = document.getElementById('whatsappModalCard');
+            card.classList.remove('scale-100');
+            card.classList.add('scale-95');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        function sendWhatsappRedirect() {
+            const solucion = document.getElementById('modalSolucion').value;
+            const espacio = document.getElementById('modalTipoEspacio').value;
+            const mensaje = document.getElementById('modalMensaje').value;
+
+            let text = `Hola, me contacto desde la página web de Toldos y Velas Acosta Spa.%0A%0A` +
+                       `*Interés:* ${solucion}%0A` +
+                       `*Tipo de Espacio:* ${espacio}%0A`;
+            
+            if(mensaje.trim() !== "") {
+                text += `*Comentarios:* ${encodeURIComponent(mensaje)}%0A`;
+            }
+            text += `%0AMe gustaría recibir orientación o solicitar una cotización.`;
+
+            // Prompt user with placeholder notice or open formatted URL
+            const whatsappPlaceholder = "[AGREGAR NÚMERO O LINK DE WHATSAPP]";
+            
+            // Format a standard alert/modal feedback informing about placeholder link
+            const url = `https://api.whatsapp.com/send?text=${text}`;
+            
+            // Open window to WhatsApp share endpoint or prompt notice
+            window.open(url, '_blank');
+            closeWhatsappModal();
+        }
+
+        // Navbar shadow on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('mainHeader');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-sm');
+            } else {
+                header.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
